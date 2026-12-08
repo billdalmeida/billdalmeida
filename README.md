@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/billdalmeida">
-    <img src="https://readme-typing-svg.demolab.com?font=Anton&size=30&duration=2800&pause=900&color=FF5000&center=true&vCenter=true&width=600&height=50&lines=FAIRE+PARLER+LA+DONN%C3%89E.;ALTERNANT+DATA+ANALYSTE.;EXCEL.+SQL.+POWER+BI." alt="Faire parler la donnée"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Anton&size=30&duration=2800&pause=900&color=FF5000&center=true&vCenter=true&width=600&height=50&lines=FAIRE+PARLER+LA+DONN%C3%89E.;DATA+ANALYST.;EXCEL.+SQL.+POWER+BI." alt="Faire parler la donnée"/>
   </a>
 </p>
 
@@ -16,7 +16,7 @@
 
 ## À PROPOS
 
-- 🎓 Alternant **Data Analyste**
+- 📊 **Data Analyst**
 - 🗄️ Bases de données : Oracle, SQL Server — modélisation, requêtes, procédures
 - 📊 Analyse et visualisation : Excel, Power BI
 
