@@ -1,9 +1,8 @@
-<!-- Bannière -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=160&section=header&text=BILL%20D'ALMEIDA&fontColor=ffffff&fontSize=64&fontAlign=50&fontAlignY=55&desc=DATA%20%C2%B7%20DATABASES%20%C2%B7%20DATAVIZ&descAlignY=82&descSize=16" width="100%" alt="Bill D'Almeida — Data"/>
+<img src="https://raw.githubusercontent.com/billdalmeida/billdalmeida/main/img/banner.svg" width="100%" alt="Bill D'Almeida — Data Analyst"/>
 
 <p align="center">
   <a href="https://github.com/billdalmeida">
-    <img src="https://readme-typing-svg.demolab.com?font=Anton&size=30&duration=2800&pause=900&color=111111&center=true&vCenter=true&width=600&height=50&lines=FAIRE+PARLER+LA+DONN%C3%89E.;ALTERNANT+DATA+ANALYSTE.;SQL.+PYTHON.+POWER+BI." alt="Faire parler la donnée"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Anton&size=30&duration=2800&pause=900&color=FF5000&center=true&vCenter=true&width=600&height=50&lines=FAIRE+PARLER+LA+DONN%C3%89E.;ALTERNANT+DATA+ANALYSTE.;SQL.+PYTHON.+POWER+BI." alt="Faire parler la donnée"/>
   </a>
 </p>
 
@@ -13,7 +12,7 @@
   <img src="https://img.shields.io/badge/Ouvert_aux_opportunit%C3%A9s-FF5000?style=for-the-badge" alt="Ouvert aux opportunités"/>
 </p>
 
----
+<img src="https://raw.githubusercontent.com/billdalmeida/billdalmeida/main/img/court-divider.svg" width="100%" alt=""/>
 
 ## À PROPOS
 
@@ -48,4 +47,4 @@
   <img src="https://streak-stats.demolab.com/?user=billdalmeida&hide_border=true&background=111111&ring=FF5000&fire=FF5000&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF5000&sideLabels=ffffff&dates=aaaaaa" height="165" alt="Streak GitHub"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FF5000&height=6&section=footer" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/billdalmeida/billdalmeida/main/img/court-divider.svg" width="100%" alt=""/>
