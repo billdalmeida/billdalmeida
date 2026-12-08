@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340">
+  <defs>
+    <radialGradient id="ball" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#ff7a33"/>
+      <stop offset="0.6" stop-color="#ff5000"/>
+      <stop offset="1" stop-color="#b83800"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff5000" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ff5000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff5000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ff5000" stop-opacity=".9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="340" fill="#0b0b0b"/>
+
+  <!-- Lignes du terrain -->
+  <g fill="none" stroke="#ffffff" stroke-opacity=".09" stroke-width="3">
+    <rect x="-2" y="95" width="230" height="150"/>
+    <path d="M228 120 A50 50 0 0 1 228 220"/>
+    <path d="M-2 25 L120 25 A250 250 0 0 1 120 315 L-2 315"/>
+    <circle cx="1280" cy="170" r="95"/>
+    <line x1="1280" y1="0" x2="1280" y2="340"/>
+  </g>
+
+  <!-- Trajectoire de tir = courbe de données -->
+  <path d="M870 330 Q 905 40 1020 95" fill="none" stroke="url(#fade)" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/>
+  <g fill="#ff5000">
+    <circle cx="880" cy="262" r="4" opacity=".35"/>
+    <circle cx="893" cy="200" r="5" opacity=".5"/>
+    <circle cx="912" cy="150" r="5.5" opacity=".65"/>
+    <circle cx="940" cy="113" r="6" opacity=".8"/>
+    <circle cx="975" cy="95" r="6.5" opacity=".9"/>
+  </g>
+
+  <!-- Ballon -->
+  <circle cx="1090" cy="160" r="150" fill="url(#glow)"/>
+  <g transform="translate(1090 160) rotate(-18)">
+    <circle r="88" fill="url(#ball)"/>
+    <g fill="none" stroke="#111" stroke-width="5" stroke-linecap="round">
+      <line x1="-88" y1="0" x2="88" y2="0"/>
+      <line x1="0" y1="-88" x2="0" y2="88"/>
+      <path d="M-62 -62 Q -20 0 -62 62"/>
+      <path d="M62 -62 Q 20 0 62 62"/>
+    </g>
+    <circle r="88" fill="none" stroke="#111" stroke-width="3" opacity=".5"/>
+  </g>
+
+  <!-- Texte -->
+  <g font-family="Impact, 'Arial Black', 'Helvetica Neue', Arial, sans-serif">
+    <text x="70" y="168" fill="#ffffff" font-size="96" font-weight="900" letter-spacing="1">BILL D'ALMEIDA</text>
+    <text x="74" y="214" fill="#ff5000" font-size="30" font-weight="900" letter-spacing="10">DATA ANALYST</text>
+  </g>
+  <text x="74" y="262" fill="#9a9a9a" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="4">EVERY SHOT IS A DATA POINT.</text>
+
+  <rect x="0" y="334" width="1280" height="6" fill="#ff5000"/>
+</svg>
