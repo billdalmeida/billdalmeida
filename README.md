@@ -45,7 +45,6 @@
 ## STATS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=billdalmeida&show_icons=true&hide_border=true&bg_color=111111&title_color=ffffff&text_color=ffffff&icon_color=FF5000&rank_icon=github" height="165" alt="Stats GitHub"/>
   <img src="https://streak-stats.demolab.com/?user=billdalmeida&hide_border=true&background=111111&ring=FF5000&fire=FF5000&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF5000&sideLabels=ffffff&dates=aaaaaa" height="165" alt="Streak GitHub"/>
 </p>
 
